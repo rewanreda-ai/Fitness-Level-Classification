@@ -32,11 +32,13 @@ This project focuses on predicting whether an individual is "Fit" or "Not Fit" b
 
 ### 4. Smart Feature Engineering
 Recognizing that the raw features lacked strong separation capability, two vital health indicators were engineered:
+
 1. **Body Mass Index (BMI):** Calculated using the formula:
-   $$\text{BMI} = \frac{\text{weight\_kg}}{(\text{height\_cm} / 100)^2}$$
+   $$\text{BMI} = \frac{\text{weight}}{\left(\frac{\text{height}}{100}\right)^2}$$
    *Boxplot visualization confirmed that BMI provided a major, highly visible separation between fit and non-fit individuals.*
+
 2. **Sleep/Activity Ratio:** Formulated to capture the balance between rest and exertion:
-   $$\text{Sleep/Activity Ratio} = \frac{\text{sleep\_hours}}{\text{activity\_index}}$$
+   $$\text{Sleep/Activity Ratio} = \frac{\text{sleep}}{\text{activity}}$$
 
 ### 5. Encoding, Scaling & Validation Split
 * **Encoding:** Applied **One-Hot Encoding** to the categorical `gender` column, expanding it into `gender_F` and `gender_M`.
